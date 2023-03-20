@@ -79,9 +79,9 @@ As a logged in user, I want to log out via an easy to find log out button on the
     * I can click "Delete" to permanently delete a Activity I have posted.
       * So that when I realize I shouldn't have publicly posted something, I can easily remove it.
 
-## Comments - CRUD
+### Comments - CRUD
 
-### Leave Comments
+#### Leave Comments
 
 * As a logged-in user, I want to be able to leave a comment for an activity.
   * When I'm on the `/activity/:id` or `/activities` page:
@@ -89,7 +89,7 @@ As a logged in user, I want to log out via an easy to find log out button on the
     * I can submit the comment and have it displayed on the activity page.
       * So that I can share my thoughts with others users about their activity.
 
-### Edit Comments
+#### Edit Comments
 
 * As a logged-in user, I want to be able to edit my own comment for an activity.
   * When I'm on the `/activity/:id` or `/activities` page:
@@ -97,7 +97,7 @@ As a logged in user, I want to log out via an easy to find log out button on the
     * I can submit the updated comment and have it displayed on the activity page.
       * So that I can correct any errors or update my opinion of the activity.
 
-### Delete Comments
+#### Delete Comments
 
 * As a logged-in user, I want to be able to delete my own comment for an activity.
   * When I'm on the `/activity/:id` or `/activities` page:
@@ -105,25 +105,25 @@ As a logged in user, I want to log out via an easy to find log out button on the
     * The comment will no longer be displayed on the activity page.
       * So that I can remove my opinion of the activity if I change my mind or if the activity is no longer relevant.
 
-## Likes - CRD
+### Likes - CRD
 
-### Leave Likes
+#### Leave Likes
 
 * As a logged-in user, I want to be able to see which activities I have liked.
   * When I'm on the `/activity/:id` or `/activities` page:
     * I want to see a count of how many people have liked it and if I have already liked it.
       * So that I can quickly see how popular an activity is and if I have liked it.
 
-### Delete Likes
+#### Delete Likes
 
 * As a logged-in user, I want to be able to easily undo my like if I change my mind.
   * When I'm on the `/activity/:id` or `/activities` page:
     * I want to be able to click a button to remove my like.
       * So that I can change my mind about whether I like an activity.
 
-## Follows - CRD
+### Follows - CRD
 
-### Creating Follows
+#### Creating Follows
 
 * As a user, I want to be able to follow other users on the platform so that I can keep up with their activity and interests.
 
@@ -133,7 +133,7 @@ As a logged in user, I want to log out via an easy to find log out button on the
     * The "created_at" timestamp for the new record is set to the current time.
     * If I try to follow a user that I am already following, no new record is created.
 
-### Viewing Follows
+#### Viewing Follows
 
 * As a user, I want to be able to view a list of users I am following and users who are following me.
 
@@ -142,7 +142,7 @@ As a logged in user, I want to log out via an easy to find log out button on the
     * I can view a list of users who are following or who are following the target user.
     * So that I can keep track of user network on the platform.
 
-### Delete Follows
+#### Delete Follows
 
 * As a user, I want to be able to unfollow users that I am currently following.
 
@@ -157,3 +157,28 @@ As a user, I want to be able to remove followers that are currently following me
 
     * The record in the "follows" table with my user ID as the "followedId" and the user's ID that I am removing a follow for as the "followerId" is deleted.
     * So that I can remove users from my network if I no longer wish them to follow me.
+
+### Photos - CRD
+
+#### Create Photos
+
+* As a logged-in user, I want to be able to upload photos for activities I've posted.
+  * When I'm on the `/activity/:id` or `/activities` page:
+    * I can upload an image related to the activity.
+    * The image will be displayed on the activity page, along with any relevant comments and likes.
+      * So that I can share photos of the activity with other users and provide a better understanding of the activity.
+
+#### View Photos
+
+* As a logged-in or logged-out user, I want to be able to view photos uploaded by other users for activities.
+  * When I'm on the `/activity/:id` page:
+    * I can view any photos that have been uploaded for the activity by the user.
+      * So that I can get a better sense of the activity or the user's experience.
+
+#### Delete Photos
+
+* As a logged-in user, I want to be able to delete my own photos.
+  * When I'm on the `/activity/:id` page:
+    * I can delete any image I have uploaded for the activity.
+    * The image will no longer be displayed on the activity page.
+      * So that I can remove any photos that are no longer relevant or that I no longer want to share.
