@@ -111,8 +111,8 @@ As a logged in user, I want to log out via an easy to find log out button on the
 
 * As a logged-in user, I want to be able to see which activities I have liked.
   * When I'm on the `/activity/:id` or `/activities` page:
-    * I want to see a count of how many people have liked it.
-      * So that I can quickly see how popular an activity is.
+    * I want to see a count of how many people have liked it and if I have already liked it.
+      * So that I can quickly see how popular an activity is and if I have liked it.
 
 ### Delete Like
 
