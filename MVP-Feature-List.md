@@ -27,7 +27,7 @@
    - Logged in users can like and unlike activities.
 
 ## Bonus Features
-## 7. AWS Implementation
+### 7. AWS Implementation
 When submitting an activity, logged in users can upload image files of approved file extensions.
-## 8. and 9. Search/ User Profile
+### 8. and 9. Search/ User Profile
 Logged in users can search other user's profiles and view them.
