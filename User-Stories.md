@@ -44,16 +44,16 @@ As a logged in user, I want to log out via an easy to find log out button on the
   - I can log out of my account and be redirected to a page displaying recent FauxTweets.
   - So that I can easily log out to keep my information secure.
 
-## Activities
+### Activities
 
-### Create Activities
+#### Create Activities
 
 * As a logged in user, I want to be able to post new Activities.
   * When I'm on the `/new-activity` page:
     * I can write and submit a new Activity.
       * So that I can share my activities with my friends.
 
-### Viewing Activities
+#### Viewing Activities
 
 * As a logged in _or_ logged out user, I want to be able to view a selection of the most recent Activities.
   * When I'm on the `/activities` page:
@@ -65,14 +65,14 @@ As a logged in user, I want to log out via an easy to find log out button on the
     * I can view the content of the Activity, as well as the associated Comments and Likes.
       * So that I can read and interact with the comments of my friends, and add my own comments in the Comments.
 
-### Updating Activities
+#### Updating Activities
 
 * As a logged in user, I want to be able to edit my Activities by clicking an Edit button associated with the Activity anywhere that Activity appears.
   * When I'm on the `/activities`, `/activities/:id`, or `/users/:id/activities` pages:
     * I can click "Edit" to make permanent changes to Activities I have posted.
       * So that I can fix any errors I make in my Activities.
 
-### Deleting Activities
+#### Deleting Activities
 
 * As a logged in user, I want to be able to delete my Activities by clicking a Delete button associated with the Activity anywhere that Activity appears.
   * When I'm on the `/activities`, `/activities/:id`, or `/users/:id/activities` pages:
