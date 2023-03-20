@@ -79,9 +79,9 @@ As a logged in user, I want to log out via an easy to find log out button on the
     * I can click "Delete" to permanently delete a Activity I have posted.
       * So that when I realize I shouldn't have publicly posted something, I can easily remove it.
 
-### Comments - CRUD
+## Comments - CRUD
 
-#### Leave Comments
+### Leave Comments
 
 * As a logged-in user, I want to be able to leave a comment for an activity.
   * When I'm on the `/activity/:id` or `/activities` page:
@@ -89,7 +89,7 @@ As a logged in user, I want to log out via an easy to find log out button on the
     * I can submit the comment and have it displayed on the activity page.
       * So that I can share my thoughts with others users about their activity.
 
-#### Edit Comments
+### Edit Comments
 
 * As a logged-in user, I want to be able to edit my own comment for an activity.
   * When I'm on the `/activity/:id` or `/activities` page:
@@ -97,7 +97,7 @@ As a logged in user, I want to log out via an easy to find log out button on the
     * I can submit the updated comment and have it displayed on the activity page.
       * So that I can correct any errors or update my opinion of the activity.
 
-#### Delete Comments
+### Delete Comments
 
 * As a logged-in user, I want to be able to delete my own comment for an activity.
   * When I'm on the `/activity/:id` or `/activities` page:
@@ -105,16 +105,16 @@ As a logged in user, I want to log out via an easy to find log out button on the
     * The comment will no longer be displayed on the activity page.
       * So that I can remove my opinion of the activity if I change my mind or if the activity is no longer relevant.
 
-### Likes - CRD
+## Likes - CRD
 
-#### Leave Like
+### Leave Like
 
 * As a logged-in user, I want to be able to see which activities I have liked.
   * When I'm on the `/activity/:id` or `/activities` page:
     * I want to see a count of how many people have liked it.
       * So that I can quickly see how popular an activity is.
 
-#### Delete Like
+### Delete Like
 
 * As a logged-in user, I want to be able to easily undo my like if I change my mind.
   * When I'm on the `/activity/:id` or `/activities` page:
