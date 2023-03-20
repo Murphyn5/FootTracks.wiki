@@ -105,3 +105,19 @@ As a logged in user, I want to log out via an easy to find log out button on the
     * The comment will no longer be displayed on the activity page.
       * So that I can remove my opinion of the activity if I change my mind or if the activity is no longer relevant.
 
+### Likes - CRD
+
+#### Leave Like
+
+* As a logged-in user, I want to be able to see which activities I have liked.
+  * When I'm on the `/activity/:id` or `/activities` page:
+    * I want to see a count of how many people have liked it.
+      * So that I can quickly see how popular an activity is.
+
+#### Delete Like
+
+* As a logged-in user, I want to be able to easily undo my like if I change my mind.
+  * When I'm on the `/activity/:id` or `/activities` page:
+    * I want to be able to click a button to remove my like.
+      * So that I can change my mind about whether I like an activity.
+
