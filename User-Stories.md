@@ -125,34 +125,35 @@ As a logged in user, I want to log out via an easy to find log out button on the
 
 ### Creating Follows
 
-As a user, I want to be able to follow other users on the platform so that I can keep up with their activity and interests.
+* As a user, I want to be able to follow other users on the platform so that I can keep up with their activity and interests.
 
-When I click the "follow" button on a user's profile:
+  * When I click the "follow" button on a user's profile:
 
-- A new record is created in the "follows" table with my user ID as the "followerId" and the user's ID that I am following as the "followedId".
-- The "created_at" timestamp for the new record is set to the current time.
-- If I try to follow a user that I am already following, no new record is created.
+    * A new record is created in the "follows" table with my user ID as the "followerId" and the user's ID that I am following as the "followedId".
+    * The "created_at" timestamp for the new record is set to the current time.
+    * If I try to follow a user that I am already following, no new record is created.
 
 ### Viewing Follows
-As a user, I want to be able to view a list of users I am following and users who are following me.
 
-When I'm on the /users/:id/following or /users/:id/followers page:
+* As a user, I want to be able to view a list of users I am following and users who are following me.
 
-- I can view a list of users who are following or who are following the target user.
-- So that I can keep track of user network on the platform.
+  * When I'm on the /users/:id/following or /users/:id/followers page:
+
+    * I can view a list of users who are following or who are following the target user.
+    * So that I can keep track of user network on the platform.
 
 ### Delete Follows
 
-As a user, I want to be able to unfollow users that I am currently following.
+* As a user, I want to be able to unfollow users that I am currently following.
 
-When I click the "unfollow" button on a user's profile or on the /users/:id/following page:
+  * When I click the "unfollow" button on a user's profile or on the /users/:id/following page:
 
-- The record in the "follows" table with my user ID as the "followerId" and the user's ID that I am unfollowing as the "followedId" is deleted.
-- So that I can remove users from my network if I no longer wish to follow them.
+    * The record in the "follows" table with my user ID as the "followerId" and the user's ID that I am unfollowing as the "followedId" is deleted.
+    * So that I can remove users from my network if I no longer wish to follow them.
 
 As a user, I want to be able to remove followers that are currently following me.
 
-When I click the "unfollow" button on a user's profile or on the /users/:id/followers page:
+  * When I click the "unfollow" button on a user's profile or on the /users/:id/followers page:
 
-- The record in the "follows" table with my user ID as the "followedId" and the user's ID that I am removing a follow for as the "followerId" is deleted.
-- So that I can remove users from my network if I no longer wish them to follow me.
+    * The record in the "follows" table with my user ID as the "followedId" and the user's ID that I am removing a follow for as the "followerId" is deleted.
+    * So that I can remove users from my network if I no longer wish them to follow me.
