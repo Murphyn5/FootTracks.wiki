@@ -79,6 +79,29 @@ As a logged in user, I want to log out via an easy to find log out button on the
     * I can click "Delete" to permanently delete a Activity I have posted.
       * So that when I realize I shouldn't have publicly posted something, I can easily remove it.
 
+### Comments - CRUD
 
+#### Leave Comments
 
+* As a logged-in user, I want to be able to leave a comment for an activity.
+  * When I'm on the `/activity/:id` or `/activities` page:
+    * I can enter a comment, for the activity.
+    * I can submit the comment and have it displayed on the activity page.
+      * So that I can share my thoughts with others users about their activity.
+
+#### Edit Comments
+
+* As a logged-in user, I want to be able to edit my own comment for an activity.
+  * When I'm on the `/activity/:id` or `/activities` page:
+    * I can edit my own review, images, and rating for the activity.
+    * I can submit the updated comment and have it displayed on the activity page.
+      * So that I can correct any errors or update my opinion of the activity.
+
+#### Delete Comments
+
+* As a logged-in user, I want to be able to delete my own comment for an activity.
+  * When I'm on the `/activity/:id` or `/activities` page:
+    * I can delete my own comment for the activity.
+    * The comment will no longer be displayed on the activity page.
+      * So that I can remove my opinion of the activity if I change my mind or if the activity is no longer relevant.
 
