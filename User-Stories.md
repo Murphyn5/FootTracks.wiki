@@ -68,16 +68,17 @@ As a logged in user, I want to log out via an easy to find log out button on the
 #### Updating Activities
 
 * As a logged in user, I want to be able to edit my Activities by clicking an Edit button associated with the Activity anywhere that Activity appears.
-  * When I'm on the `/activities`, `/activities/:id`, or `/users/:id/activities` pages:
+  * When I'm on the `/activities`, or `/users/:id/activities` pages:
     * I can click "Edit" to make permanent changes to Activities I have posted.
       * So that I can fix any errors I make in my Activities.
 
 #### Deleting Activities
 
 * As a logged in user, I want to be able to delete my Activities by clicking a Delete button associated with the Activity anywhere that Activity appears.
-  * When I'm on the `/activities`, `/activities/:id`, or `/users/:id/activities` pages:
-    * I can click "Delete" to permanently delete a Activity I have posted.
+  * When I'm on the `/activities`, or `/users/:id/activities` pages:
+    * I can click "Delete" to permanently delete a Activity I have posted and all associated comments.
       * So that when I realize I shouldn't have publicly posted something, I can easily remove it.
+      * So that I can delete all comments associated with something that I shouldn't have publicly posted.
 
 ### Comments - CRUD
 
