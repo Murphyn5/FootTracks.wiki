@@ -17,7 +17,7 @@
 
 <img width="876" alt="Screen Shot 2023-03-20 at 7 25 31 PM" src="https://user-images.githubusercontent.com/63930644/226505020-516a8d6b-8560-4ebe-b995-fa55c125e3dc.png">
 
-## Home feed
+## Home feed / Current User activities
 
 <img width="909" alt="Screen Shot 2023-03-20 at 7 31 26 PM" src="https://user-images.githubusercontent.com/63930644/226505346-3e897b18-a141-4bca-8683-9797ee53e50e.png">
 
