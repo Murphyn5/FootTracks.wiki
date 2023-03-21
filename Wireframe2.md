@@ -2,12 +2,12 @@
 
 ## Styling Choices
 
-* Font Family: Google Fonts "Open Sans Regular 400", "Lato", "Sans-Serif"
+* Font Family: MaisonNeue,Segoe UI,Helvetica Neue,-apple-system,system-ui,BlinkMacSystemFont,Roboto,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol
 * Buttons
-  * Font Color: #32a852
-* Background Color: #edf0ee
-  * Login/Sign Up Form
-  * Background Color: #fff
+  * Font Color: #000
+  * Background Color: #fc5200
+* Login/Sign Up Form
+  * Background Color: #f7f7fa
 
 ## Sign-up Page
 
