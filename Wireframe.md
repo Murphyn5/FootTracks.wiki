@@ -4,7 +4,7 @@
 
 * Font Family: MaisonNeue,Segoe UI,Helvetica Neue,-apple-system,system-ui,BlinkMacSystemFont,Roboto,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol
 * Buttons
-  * Font Color: #000
+  * Font Color: #ffffff
   * Background Color: #fc5200
 * Login/Sign Up Form
   * Background Color: #f7f7fa
