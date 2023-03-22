@@ -7,7 +7,7 @@
   * Font Color: #ffffff
   * Background Color: #5577ff
 * Login/Sign Up Form
-  * Background Color: #4ba2f8
+  * Background Color: #f7f7fa;
 
 ## Sign-up Page
 
