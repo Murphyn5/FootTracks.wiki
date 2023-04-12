@@ -1,5 +1,5 @@
 
-![LittleFoot](https://user-images.githubusercontent.com/63930644/231608464-33c8f0ea-99f7-479d-98b1-677566e44031.png)
+![Screen Shot 2023-04-12 at 4 38 03 PM](https://user-images.githubusercontent.com/63930644/231608869-df0ef25b-b93d-4ff3-9b34-3e3c843db31a.png)
 
 # Welcome to the FootTracks wiki!
 
